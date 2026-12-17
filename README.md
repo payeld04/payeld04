@@ -10,15 +10,6 @@
 
 </div>
 
-## The idea behind the work
-
-> Learning. Growing. Serviving.
-
-- 📍 Based in **India**
-- 👥 **3** followers · **7** following
-
-*Small, useful work over vague claims.*
-
 ## Projects
 
 <table>
